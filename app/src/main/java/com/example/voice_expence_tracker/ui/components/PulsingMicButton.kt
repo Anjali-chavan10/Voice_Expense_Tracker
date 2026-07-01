@@ -65,9 +65,9 @@ fun PulsingMicButton(
                         date = parsed.date
                     )
 
-                    viewModel.saveExpense(dto) {
-                        Toast.makeText(context, "Expense saved", Toast.LENGTH_SHORT).show()
-                    }
+                    viewModel.saveExpense(dto)
+                    Toast.makeText(context, "Expense saved", Toast.LENGTH_SHORT).show()
+
 
                 }, onError = { err ->
                     isListening = false
